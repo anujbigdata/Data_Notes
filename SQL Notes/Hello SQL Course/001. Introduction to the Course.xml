@@ -1,0 +1,62 @@
+<title>001. Introduction to the Course</title>
+<h2>Who is this Course for?</h2>
+<h2>This Course is for you if you can answer “yes” to all of these questions.</h2>
+<ul>
+  <li>1. Do you have access to a computer with an RDBMS (Relational Database Management System — software used to store and manage data in tables) like MySQL already installed, or do you have the ability to install one?</li>
+  <li>2. Do you want to learn, understand, and remember how to <b>create tables and databases</b>?</li>
+  <li> Do you want to write statements to <b>create, read, update, and delete</b> data?</li>
+  <li>3. Do you prefer <b>stimulating dinner party conversation</b> (fun and interesting talks) over dry, dull academic lectures?</li>
+  <li>If yes, this Course is for you.</li>
+</ul>
+<h2>Who should probably back away from this Course ?</h2>
+<ul>
+  <li>You should probably stay away from this book if you can answer “yes” to any of these questions.</li>
+  <li>1. Are you completely comfortable with beginner and intermediate SQL syntax (the rules and grammar for writing SQL commands), and are you looking for something to help you with <b>advanced database design</b>?</li>
+  <li><em>(Note box)</em>: But if you would like a refresher (a quick review), and you never quite understood atomic data (data that cannot be divided into smaller meaningful parts) or left outer joins (a type of SQL join that keeps all rows from the left table), this book can help.</li>
+  <li>2. Are you an expert SQL programmer looking for a <b>concise reference book</b> (a short, quick-lookup guide)?</li>
+  <li>3. Are you <b>afraid to try something different</b>?</li>
+  <li>Would you rather have a root canal (a dental treatment) than mix stripes with plaids (clashing clothing patterns)?</li>
+  <li>Do you believe a technical book cannot be serious if it references <em>Project Runway</em>, <em>Friends</em>, and Alexandre Dumas?</li>
+  <li>If yes, this book is not for you.</li>
+</ul>
+<h2>We know what you’re thinking</h2>
+<ul>
+  <li>“How can <em>this</em> be a serious SQL book?”</li>
+  <li>“What’s with all the graphics (pictures and drawings)?”</li>
+  <li>“Can I actually <em>learn</em> it this way?”</li>
+</ul>
+<h2>We know what your brain is thinking</h2>
+<ul>
+  <li><em>(Here you'll show your own table/diagram.)</em></li>
+  <li>Diagram text: “Your brain thinks THIS is important.” with an arrow pointing to a drawing of a tiger.</li>
+  <li>Your brain craves novelty (new and unusual things).</li>
+  <li>It’s always searching, scanning, and <em>waiting</em> for something unusual.</li>
+  <li>It was built that way, and it helps you stay alive.</li>
+  <li>So what does your brain do with all the routine, ordinary, normal things you encounter?</li>
+  <li>It does everything it <em>can</em> to stop them from interfering with the brain’s <em>real</em> job—recording things that <em>matter</em>.</li>
+  <li>It doesn’t bother saving the boring things.</li>
+  <li>Boring things never make it past the “this is obviously not important” filter.</li>
+  <li>How does your brain <em>know</em> what’s important?</li>
+  <li>Suppose you’re out for a day hike and a tiger jumps in front of you.</li>
+  <li>What happens inside your head and body?</li>
+  <li>Neurons (brain cells that send signals) fire.</li>
+  <li>Emotions crank up (become very strong).</li>
+  <li><em>Chemicals surge</em> (chemicals rush through your body).</li>
+  <li>And that’s how your brain knows…</li>
+</ul>
+<h2>This must be important! Don’t forget it!</h2>
+<ul>
+  <li>But imagine you’re at home, or in a library.</li>
+  <li>It’s a safe, warm, tiger-free zone.</li>
+  <li>You’re studying, getting ready for an exam.</li>
+  <li>Or trying to learn some tough technical topic your boss thinks will take a week, ten days at the most.</li>
+  <li>Just one problem.</li>
+  <li>Your brain’s trying to do you a big favor.</li>
+  <li>It’s trying to make sure that this <em>obviously</em> non-important content doesn’t clutter up (fill up or waste) scarce resources (limited storage space in the brain).</li>
+  <li>Resources that are better spent storing the really <em>big</em> things.</li>
+  <li>Like tigers.</li>
+  <li>Like the danger of fire.</li>
+  <li>Like how you should never have posted those “party” photos on your Facebook page.</li>
+  <li>And there’s no simple way to tell your brain: “Hey brain, thank you very much, but no matter how dull this book is, and how little I’m registering on the emotional Richter scale (how strong your emotional reaction is) right now, I really <em>do</em> want you to keep this stuff around.”</li>
+</ul>
+<hr/>
