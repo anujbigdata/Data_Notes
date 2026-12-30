@@ -1,0 +1,33 @@
+{
+  "v": 1,
+  "items": {
+    "3e887013-4db7-5b9a-b1cb-60e1c58c212d": {
+      "created": [
+        1798628521,
+        1798644647330
+      ],
+      "modified": [
+        1798628521,
+        1798644647330
+      ],
+      "path": [
+        "Computer_Science/Pre Backend Notes/countriesapi-app/components/CountryDetailShimmer.css",
+        1798644647330
+      ]
+    },
+    "4eb12543-becd-599d-affb-3c1d4a45daeb": {
+      "created": [
+        1798628521,
+        1798644647330
+      ],
+      "modified": [
+        1798628521,
+        1798644647330
+      ],
+      "path": [
+        "Computer_Science/Pre Backend Notes/countriesapi-app/components/Header.jsx",
+        1798644647330
+      ]
+    }
+  }
+}

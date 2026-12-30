@@ -1,0 +1,33 @@
+{
+  "v": 1,
+  "items": {
+    "80136f86-11d4-5043-a1ce-768bed9fbfcb": {
+      "created": [
+        1798628521,
+        1798644647330
+      ],
+      "modified": [
+        1798628521,
+        1798644647330
+      ],
+      "path": [
+        "Computer_Science/Pre Backend Notes/creating-udp-server/package.json",
+        1798644647330
+      ]
+    },
+    "e9c082bc-4e81-5a61-86a6-0b8d06b9a095": {
+      "created": [
+        1798628521,
+        1798644647330
+      ],
+      "modified": [
+        1798628521,
+        1798644647330
+      ],
+      "path": [
+        "Computer_Science/Pre Backend Notes/countriesapi-app/countriesData.js",
+        1798644647330
+      ]
+    }
+  }
+}

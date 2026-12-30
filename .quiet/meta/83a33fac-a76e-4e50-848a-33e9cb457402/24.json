@@ -1,0 +1,47 @@
+{
+  "v": 1,
+  "items": {
+    "3b007a05-4182-5a1f-bb3d-14bdc0657781": {
+      "created": [
+        1798628521,
+        1798644647330
+      ],
+      "modified": [
+        1798628521,
+        1798644647330
+      ],
+      "path": [
+        "Computer_Science/Pre Backend Notes/networking-capabilities-of-nodejs/package.json",
+        1798644647330
+      ]
+    },
+    "be0cb2de-d367-5575-a49a-7b8b6e3f2f63": {
+      "created": [
+        1798628521,
+        1798644647330
+      ],
+      "modified": [
+        1798628521,
+        1798644647330
+      ],
+      "path": [
+        "Computer_Science/Pre Backend Notes/countriesapi-app/parcel-out.log",
+        1798644647330
+      ]
+    },
+    "bf691dd3-9528-590c-946d-6ddd9355c00a": {
+      "created": [
+        1798628521,
+        1798644647330
+      ],
+      "modified": [
+        1798628521,
+        1798644647330
+      ],
+      "path": [
+        "Computer_Science/Pre Backend Notes/networking-capabilities-of-nodejs/app.js",
+        1798644647330
+      ]
+    }
+  }
+}

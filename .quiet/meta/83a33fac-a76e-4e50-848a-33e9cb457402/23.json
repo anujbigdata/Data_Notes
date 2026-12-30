@@ -1,0 +1,47 @@
+{
+  "v": 1,
+  "items": {
+    "9af83eff-8358-59aa-af8e-2e025b7ddcb9": {
+      "created": [
+        1798628521,
+        1798644647330
+      ],
+      "modified": [
+        1798628521,
+        1798644647330
+      ],
+      "path": [
+        "Computer_Science/Pre Backend Notes/countriesapi-app/hooks/useWindowSize.js",
+        1798644647330
+      ]
+    },
+    "ce7feeb4-1543-5a53-b9b7-d474d18914ff": {
+      "created": [
+        1798628521,
+        1798644647330
+      ],
+      "modified": [
+        1798628521,
+        1798644647330
+      ],
+      "path": [
+        "Computer_Science/Pre Backend Notes/networking-capabilities-of-nodejs/",
+        1798644647330
+      ]
+    },
+    "d599c8a9-e89d-5695-b739-19b74a6ddff7": {
+      "created": [
+        1798628521,
+        1798644647330
+      ],
+      "modified": [
+        1798628521,
+        1798644647330
+      ],
+      "path": [
+        "Computer_Science/Pre Backend Notes/countriesapi-app/components/Test.jsx",
+        1798644647330
+      ]
+    }
+  }
+}
